@@ -1,0 +1,45 @@
+site_name: Cyber Security สำหรับมือใหม่
+site_description: หลักสูตรความปลอดภัยไซเบอร์ฉบับภาษาไทยสำหรับผู้เริ่มต้น
+site_url: https://sigmaf001.github.io/Cyber-Security-Beginner-Learning/
+docs_dir: src
+site_dir: docs
+
+theme:
+  name: material
+  language: th
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: สลับเป็นโหมดมืด
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: สลับเป็นโหมดสว่าง
+  features:
+    - navigation.instant
+    - navigation.top
+    - search.suggest
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - tables
+  - attr_list
+
+nav:
+  - หน้าแรก: index.md
+  - บทที่ 1 - ความปลอดภัยไซเบอร์คืออะไร: lesson1.md
+  - บทที่ 2 - CIA Triad: lesson2.md
+  - บทที่ 3 - ภัยคุกคามไซเบอร์: lesson3.md
+  - บทที่ 4 - รหัสผ่านและการยืนยันตัวตน: lesson4.md
+  - บทที่ 5 - เครือข่ายเบื้องต้น: lesson5.md
+  - บทที่ 6 - การเข้ารหัสเบื้องต้น: lesson6.md
+  - บทที่ 7 - การป้องกันตัวเองออนไลน์: lesson7.md
+  - บทที่ 8 - แนวทางอาชีพสายไซเบอร์: lesson8.md
